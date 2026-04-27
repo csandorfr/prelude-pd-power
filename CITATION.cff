@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "PRELUDE-PD Power Calculations"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Tzoulis"
+    given-names: "Charalampos"
+    affiliation: "University of Bergen / Neuro-SysMed Centre"
+  - family-names: "Sandor"
+    given-names: "Cynthia"
+    affiliation: "Imperial College London"
+  - name: "PRELUDE-PD consortium"
+repository-code: "https://github.com/<your-username>/prelude-pd-power"
+abstract: >
+  Reproducible power calculations for the PRELUDE-PD grant proposal
+  to the Michael J. Fox Foundation Immune Profiling Insights RFA 2026.
+  Provides the code and effect-size justifications underlying every
+  power and minimum-detectable-effect value reported in the proposal.
+keywords:
+  - Parkinson's disease
+  - power analysis
+  - sample size
+  - immune profiling
+  - REM sleep behaviour disorder
+  - alpha-synuclein
+  - reproducibility
+license: MIT
+version: "1.0.0"
+date-released: "2026-04-27"
